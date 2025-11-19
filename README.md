@@ -12,7 +12,7 @@
 ---
 
 ## 🧩 Overview
-This document presents the **Low Level Design (LLD)** for the **Conference Room Booking System**.  
+**Low Level Design (LLD)** for the **Conference Room Booking System**.  
 It defines class structure, relationships, and flow for room booking operations such as adding rooms, searching availability, and managing bookings.
 
 ---
